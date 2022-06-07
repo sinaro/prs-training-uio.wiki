@@ -1,5 +1,5 @@
 ## Date
-This is a two-day workshop to be held 26-27 September 2022.
+This is a two-day workshop to be held September 26-27th, 2022.
 
 ## Tentative program
 ### Day 1
